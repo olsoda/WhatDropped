@@ -1,0 +1,8 @@
+package-as: WhatDropped
+
+ignore:
+  - tests
+  - tools
+  - dist
+  - .gitignore
+  - README.md

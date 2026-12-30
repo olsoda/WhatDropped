@@ -1,0 +1,19 @@
+## Interface: 16001
+## Title: What Dropped (Raid Loot Tracker)
+## Notes: Remembers everything that dropped this raid, so you can plan your rolls.
+## Author: Destressor
+## Version: 0.3.0
+## Category: Loot
+## X-License: GPL-3.0-or-later
+## IconTexture: Interface\AddOns\WhatDropped\Art\logo
+## SavedVariables: WhatDroppedDB
+## SavedVariablesPerCharacter: WhatDroppedCharDB
+## AddonCompartmentFunc: WhatDropped_OnAddonCompartmentClick
+
+Core.lua
+Session.lua
+Items.lua
+Comm.lua
+Tracker.lua
+UI.lua
+Main.lua
